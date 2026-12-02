@@ -1,4 +1,5 @@
-const API_URL = "https://script.google.com/macros/s/AKfycbyg2v4hJ2g8-iCe_nHjwy8N-vUDNy3t7zYIkouqehSMCfLVrXb-0VSG5psxPfvfdY6PYw/exec";
+// const API_URL = "https://script.google.com/macros/s/AKfycbyg2v4hJ2g8-iCe_nHjwy8N-vUDNy3t7zYIkouqehSMCfLVrXb-0VSG5psxPfvfdY6PYw/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbzCQTAPx5r8-b2GQSt_uuoI7Jnfdv2qxjrp0Vysy_RrARZhqPf0YF2qBtNh6S8KmoT98Q/exec"
 
 const username = document.getElementById("username");
 const message = document.getElementById("message");
